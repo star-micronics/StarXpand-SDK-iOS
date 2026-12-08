@@ -14,51 +14,51 @@
 		</data>
 		<key>Headers/StarIO10Error.h</key>
 		<data>
-		TE17L2gN7fyRcIJ47prbB4fHiUk=
+		wDc4ZlSqPXopeLSpQTgfykLla9E=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Cc5wJcMFkuPoYiTU1BT1snRNWgI=
+		fojVH7NCKMtJf5XxQMsaZT+wVco=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		LMhKdZQvZRd4PoMoiKLt5TAzcOk=
+		RbgKC3Aj2kmdTdJzXm4ixzM7QxI=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		qDwfQWLK9J8yK/NMwSjtgKML2BM=
+		5nTm2NXBtdZjpX8RHCdlKJ8jrCE=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		D6UBc6CG6b0kuT8b56ov5UCAVJs=
+		e9GHwpsK6/nDNUk9oAyKB5ioey0=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		qDwfQWLK9J8yK/NMwSjtgKML2BM=
+		5nTm2NXBtdZjpX8RHCdlKJ8jrCE=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		106+V4iRc+fDsa36byrEJL47f70=
+		TrRoz2IzDuVgydrhI7YePDTCsbY=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		LMhKdZQvZRd4PoMoiKLt5TAzcOk=
+		RbgKC3Aj2kmdTdJzXm4ixzM7QxI=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		VQu2dKpHspEG6bSfiwJFIrlTN58=
+		Fv4ma2pENEXmc3oOMagEDOvUxwA=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		OMhA7TF4t5UtPTDeFIbvEyc9dAg=
+		OZOYLPA/pMJJYBJXo7/pYW6A0ZA=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		VQu2dKpHspEG6bSfiwJFIrlTN58=
+		Fv4ma2pENEXmc3oOMagEDOvUxwA=
 		</data>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		XzJKBBu5hXF1qI9u+5yrIk62oxw=
+		jborYlJoFtxYwXB7HJg3ewQ1frA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -113,77 +113,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IQhATddRxeVC5KJFIKTtk3vyAm6J3w0TlaoeVNUMopQ=
+			jPzEjwdf+z3U8eJ+TGS8ifaiLXlBBDoblxR9UN5sNGk=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FswBCAnaqs+gY/MpKAZZbeFgWtc6HYUvCpWXnF6aVik=
+			roxyo2nBB0bLpV7I8bkXJulPk8JJ2iM5GCeb5tDTKPE=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d/Ji4R8UIezYNudw4Gu8jZpC/7NWW1rgOq2touvwcfQ=
+			yo+nFAlxHIb5Y6DjEoyNbZutwgJB42A3HX/cGplzyVk=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			74ZEfp2U5l80HP+Um9BIngZ8R8xcPmIrraImQroU6Mo=
+			bnS6t5bKnPfHSKHlBAsTT2U3zthHtuc82l9NSYMvtJ4=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			d/Ji4R8UIezYNudw4Gu8jZpC/7NWW1rgOq2touvwcfQ=
+			yo+nFAlxHIb5Y6DjEoyNbZutwgJB42A3HX/cGplzyVk=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n+Ref91zRAOo6uF8ykyUsYQNDpobqZutqNdnhznyLto=
+			jVCvRA+9DGkCsJK4Cmv31yxvPnZhdxZF8RH6IvwHUv8=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FswBCAnaqs+gY/MpKAZZbeFgWtc6HYUvCpWXnF6aVik=
+			roxyo2nBB0bLpV7I8bkXJulPk8JJ2iM5GCeb5tDTKPE=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tQnUxMKCdOGVm3i7J5tW3V6z4c6LtVd7QO8/OiaQ1dU=
+			lzexgaAujLa34c/+FRF4B79OZu24Dhcw7JgMJSePqa8=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rBn4/4J6Ui77dWYv/p4PksPXIX7i9OsI+YUDw6Gtb4A=
+			jyiRXaH9GBby4ZInIRVq+XZ9nUPZ8htFkve+6ljcST4=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tQnUxMKCdOGVm3i7J5tW3V6z4c6LtVd7QO8/OiaQ1dU=
+			lzexgaAujLa34c/+FRF4B79OZu24Dhcw7JgMJSePqa8=
 			</data>
 		</dict>
 		<key>Modules/StarIO10.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			T0B7VX658dQQshJPcBclff/ECGzpZ7bkZQOpbJQquac=
+			flIrMmC62s905WUg+sTDcImsSNZi6g6FZTWDfAgNWAc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -42,15 +42,15 @@ struct PrintingView: View {
 }
 
 @MainActor
-class PrintingViewModel: ObservableObject {
+class PrintingViewModel: ObservableObject, PrintProgressDelegate {
     @Published var logText = ""
-    
+
     func printing(_ starConnectionSettings: StarConnectionSettings) async {
-        var log = ""
-        logText = log
+        logText = ""
 
         let printer = StarPrinter(starConnectionSettings)
-        
+        printer.printProgressDelegate = self
+
         do {
             try await printer.open()
             defer {
@@ -58,18 +58,53 @@ class PrintingViewModel: ObservableObject {
                     await printer.close()
                 }
             }
-            try await printer.print(command: createDrawerCommand())
 
-            try await printer.print(command: createPrinterCommand())
+            let timeFormatter = DateFormatter()
+            timeFormatter.locale = Locale(identifier: "en_US_POSIX")
+            timeFormatter.dateFormat = "HH:mm:ss"
 
-            log = "Success"
+            let drawerOptions = PrintOptions()
+            drawerOptions.enableCheckStatus = false
+            drawerOptions.requestId = "drawer-\(timeFormatter.string(from: Date()))"
+            try await printer.print(command: createDrawerCommand(), options: drawerOptions)
+
+            let printerOptions = PrintOptions()
+            printerOptions.requestId = "receipt-\(timeFormatter.string(from: Date()))"
+            try await printer.print(command: createPrinterCommand(), options: printerOptions)
+
+            appendLog("\nSuccess")
         } catch let error {
-            log = "Error: \(error)"
+            appendLog("\nError: \(error)")
         }
-        print (log)
-        logText = log
     }
-    
+
+    private func appendLog(_ log: String) {
+        print(log)
+        logText.append(log + "\n")
+    }
+
+    nonisolated func printer(_ printer: StarPrinter, printProgressDidChange step: PrintProgressStep, requestId: String?) {
+        let log = "Progress: \(step) (\(requestId ?? "nil"))"
+        Task { @MainActor in
+            appendLog(log)
+        }
+    }
+
+    nonisolated func printer(_ printer: StarPrinter, printErrorDidOccur error: any Error, step: PrintProgressStep, requestId: String?) {
+        let log = "Print Error: \(step) (\(requestId ?? "nil")) \(error)"
+        Task { @MainActor in
+            appendLog(log)
+        }
+    }
+
+    // Notified when the printer is holding paper. Printing resumes after the paper is removed.
+    nonisolated func printer(_ printer: StarPrinter, waitingForPrinterReadyDidUpdate status: StarPrinterStatus, requestId: String?) {
+        let log = "Waiting for Printer Ready: (\(requestId ?? "nil")) paperPresent=\(status.detail.paperPresent.map { "\($0)" } ?? "nil")"
+        Task { @MainActor in
+            appendLog(log)
+        }
+    }
+
     private func createPrinterCommand() -> String {
         guard let logo = UIImage(named: "logo_01") else {
             print("Failed to load \"logo_01.png\".")

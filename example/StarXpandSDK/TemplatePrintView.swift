@@ -107,7 +107,6 @@ class TemplatePrintViewModel: ObservableObject {
         }
         
         let printer = StarPrinter(starConnectionSettings)
-        printer.template = template
         
         do {
             try await printer.open()
@@ -117,7 +116,10 @@ class TemplatePrintViewModel: ObservableObject {
                 }
             }
             
-            try await printer.print(command: fieldData)
+            let options = PrintOptions()
+            options.template = template
+            
+            try await printer.print(command: fieldData, options: options)
             
             log = "Success"
         } catch let error {

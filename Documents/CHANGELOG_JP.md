@@ -2,6 +2,50 @@
 
 # 変更履歴
 
+## 2.15.0 (2026/11/30)
+
+#### 追加
+
+* mC-Label2 (ファームウェア Ver 3.0以降) で利用可能な、縦1.41倍フォントを設定するAPIを追加
+  * Enum `BaseMagnification.x1_41_height`
+* `StarPrinter`クラスのメソッドの引数として利用する、以下のOptionsクラスを追加
+  * `OpenOptions`
+  * `PrintOptions`
+  * `SpoolPrintOptions`
+  * `GetStatusOptions`
+  * `GetSpoolJobStatusOptions`
+  * `GetSpoolJobStatusListOptions`
+  * `GetStarConfigurationOptions`
+  * `SetStarConfigurationOptions`
+* プリンターが用紙切れやカバーオープンなどのエラー状態でも、プリンターにデータを送信可能にするためのプロパティを追加
+  * `PrintOptions.enableCheckStatus`
+* 印刷処理の進捗、エラー、プリンターが印刷可能になるまでの待機を通知するAPIを追加
+  * `StarPrinter.printProgressDelegate`
+  * `PrintProgressDelegate`
+  * Enum `PrintProgressStep`
+  * `PrintOptions.requestId` : 通知に含める識別子を指定可能
+* ファームウェア更新の状態を表すEnum `FirmwareUpdateStep`に値を追加し、より詳しい進捗を確認可能
+* 端末のメモリを確保できなかったことを表すエラーを追加
+  * `StarIO10Error.memoryAllocationFailed`
+
+#### 廃止予定
+
+* 以下のAPIを非推奨に設定 : これらは、2028年11月以降の機能追加のリリースで削除する予定です
+  * `StarPrinter.openTimeout`
+  * `StarPrinter.getStatusTimeout`
+  * `StarPrinter.printTimeout`
+  * `StarPrinter.template`
+  * `StarPrinter.starConfigurationTimeout`
+  * `StarPrinter.getStarConfiguration(password: String? = nil)`
+
+#### 修正
+
+* 以下のAPIで印刷データを生成する際、画像処理のためのメモリ確保に失敗した場合にクラッシュする問題を修正 : 本バージョンより、左記ケースでは、`StarPrinter.print()`で`StarIO10Error.memoryAllocationFailed`が発生します。印刷データをテンプレートとして指定した場合も同様です
+  * `PrinterBuilder.actionPrintImage`
+  * `PageModeBuilder.actionPrintImage`
+  * `DisplayBuilder.actionShowImage`
+* `StarIO10Logger` クラスでログ収集中に、約2.5MB以上のデータを一度にプリンターへ送信すると、StarIO10フレームワークが提供するAPIが応答しなくなることがある問題を修正
+
 ## 2.14.1 (2026/10/21)
 
 #### 変更
