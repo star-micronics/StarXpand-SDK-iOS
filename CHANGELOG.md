@@ -2,6 +2,12 @@
 
 # Change Log
 
+## 2.15.1 (2026/12/22)
+
+#### Fixed
+
+* Fixed an issue where `inputDevice(printer:didReceive:)` of `InputDeviceDelegate` could be called repeatedly with the same data when a barcode was scanned once with an mPOP.
+
 ## 2.15.0 (2026/11/30)
 
 #### Added

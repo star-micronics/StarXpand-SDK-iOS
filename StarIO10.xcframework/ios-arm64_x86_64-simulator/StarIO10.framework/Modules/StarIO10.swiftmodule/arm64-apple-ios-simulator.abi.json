@@ -44769,7 +44769,7 @@
       "kind": "StringLiteral",
       "offset": 61,
       "length": 8,
-      "value": "\"2.15.0\""
+      "value": "\"2.15.1\""
     },
     {
       "filePath": "\/Users\/smjbuildpc\/builds\/3sVdDEWwD\/0\/Software\/Library\/stario10\/stario10_ios\/StarIO10\/Generated\/StarIO10VersionInfo.swift",
@@ -45321,6 +45321,20 @@
       "filePath": "\/Users\/smjbuildpc\/builds\/3sVdDEWwD\/0\/Software\/Library\/stario10\/stario10_ios\/StarIO10\/Monitor\/InputDeviceDelegateManager.swift",
       "kind": "BooleanLiteral",
       "offset": 151,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/smjbuildpc\/builds\/3sVdDEWwD\/0\/Software\/Library\/stario10\/stario10_ios\/StarIO10\/Monitor\/InputDeviceDelegateManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 989,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/smjbuildpc\/builds\/3sVdDEWwD\/0\/Software\/Library\/stario10\/stario10_ios\/StarIO10\/Monitor\/InputDeviceDelegateManager.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1034,
       "length": 5,
       "value": "false"
     },
@@ -47332,6 +47346,13 @@
       "offset": 561,
       "length": 3,
       "value": "127"
+    },
+    {
+      "filePath": "\/Users\/smjbuildpc\/builds\/3sVdDEWwD\/0\/Software\/Library\/stario10\/stario10_ios\/StarIO10\/Monitor\/PollingMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 512,
+      "length": 5,
+      "value": "2000"
     },
     {
       "filePath": "\/Users\/smjbuildpc\/builds\/3sVdDEWwD\/0\/Software\/Library\/stario10\/stario10_ios\/StarIO10\/Error\/StarIO10ErrorMessage.swift",
